@@ -1,0 +1,59 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #301abc;
+}
+
+form {
+    background: rgb(91, 177, 247);
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+input {
+    padding: 8px;
+    width: 220px;
+}
+
+/* Senha com ícone */
+.senha-box {
+    position: relative;
+    display: inline-block;
+}
+
+.senha-box input {
+    width: 220px;
+    padding-right: 30px;
+}
+
+#toggleSenha {
+    position: absolute;
+    right: 8px;
+    top: 6px;
+    cursor: pointer;
+}
+
+/* Feedback visual */
+input.erro {
+    border: 2px solid rgb(255, 0, 0);
+}
+
+input.sucesso {
+    border: 2px solid rgb(43, 255, 43);
+}
+
+small {
+    color: rgb(159, 0, 0);
+    font-size: 12px;
+}
+
+/* Telefones */
+.campo {
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 6px;
+    cursor: pointer;
+}
